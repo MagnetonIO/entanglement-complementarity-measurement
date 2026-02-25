@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entanglement, Complementarity, and Measurement as Categorical Phenomena | YonedaAI</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: #0a0a0f;
+            color: #e0e0e8;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 3rem 1.5rem;
+        }
+        .container { max-width: 720px; width: 100%; }
+        .back-links { margin-bottom: 2rem; font-size: 0.9rem; }
+        .back-links a {
+            color: #6c5ce7;
+            text-decoration: none;
+            margin-right: 1.5rem;
+            transition: color 0.2s;
+        }
+        .back-links a:hover { color: #a29bfe; }
+        .category {
+            display: inline-block;
+            background: rgba(108, 92, 231, 0.15);
+            color: #6c5ce7;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            padding: 0.25rem 0.75rem;
+            border-radius: 3px;
+            border: 1px solid rgba(108, 92, 231, 0.3);
+            margin-bottom: 1rem;
+        }
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ffffff;
+            line-height: 1.3;
+            margin-bottom: 0.75rem;
+        }
+        .author {
+            color: #888;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(0, 200, 150, 0.12);
+            color: #00c896;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            padding: 0.2rem 0.6rem;
+            border-radius: 3px;
+            border: 1px solid rgba(0, 200, 150, 0.3);
+            margin-left: 0.75rem;
+            vertical-align: middle;
+        }
+        .abstract {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid #6c5ce7;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 2.5rem;
+            border-radius: 0 4px 4px 0;
+            font-size: 0.95rem;
+            color: #c0c0cc;
+        }
+        .links { display: flex; flex-direction: column; gap: 0.75rem; }
+        .links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #6c5ce7;
+            text-decoration: none;
+            font-size: 0.95rem;
+            padding: 0.6rem 1rem;
+            border: 1px solid rgba(108, 92, 231, 0.25);
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        .links a:hover {
+            background: rgba(108, 92, 231, 0.1);
+            border-color: #6c5ce7;
+            color: #a29bfe;
+        }
+        .links .label { color: #888; font-size: 0.85rem; min-width: 5rem; }
+        hr { border: none; border-top: 1px solid rgba(255,255,255,0.06); margin: 2.5rem 0; }
+        .footer { font-size: 0.8rem; color: #555; }
+        .footer a { color: #6c5ce7; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="back-links">
+            <a href="https://yonedaai.com">&larr; yonedaai.com</a>
+            <a href="https://github.com/MagnetonIO/yoneda-ai">&larr; Parent Project</a>
+        </div>
+
+        <span class="category">quant-ph</span>
+        <h1>Entanglement, Complementarity, and Measurement as Categorical Phenomena <span class="badge">Peer Reviewed</span></h1>
+        <p class="author">Matthew Long / The YonedaAI Collaboration</p>
+
+        <div class="abstract">
+            <p>Entanglement, complementarity, and quantum measurement have traditionally been treated as separate features requiring independent postulates. Within the framework of quantum perspectivism, we show that all three phenomena arise as natural consequences of the categorical structure imposed by the Yoneda constraint. Entanglement is characterized as the failure of a composite presheaf to decompose as a product of representables. Complementarity emerges from the non-commutativity of the monoidal structure on hom-sets. Measurement is recast as the restriction of a presheaf along a functor induced by the observer-system interaction. These categorical characterizations unify the three phenomena under a single structural principle and yield new quantitative results, including categorical bounds on entanglement entropy and a derivation of the Tsirelson bound from naturality conditions.</p>
+        </div>
+
+        <div class="links">
+            <a href="../papers/entanglement-complementarity-measurement.pdf">
+                <span class="label">PDF</span> Download Paper
+            </a>
+            <a href="https://github.com/MagnetonIO/entanglement-complementarity-measurement">
+                <span class="label">GitHub</span> Source Repository
+            </a>
+            <a href="../src/entanglement-complementarity-measurement/">
+                <span class="label">Haskell</span> Implementation Code
+            </a>
+        </div>
+
+        <hr>
+        <div class="footer">
+            <a href="https://yonedaai.com">YonedaAI</a> &mdash; Quantum Perspectivism Research
+        </div>
+    </div>
+</body>
+</html>
